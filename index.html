@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Free Phone Upgrade Pack — Instant Download</title>
+<meta name="description" content="100+ wallpapers, captions, AI prompts & productivity shortcuts. Tap to unlock the free pack." />
+<style>
+  :root{--bg:#0f1724;--card:#0b1220;--accent:#8b5cf6;--muted:#9aa4b2;--white:#f8fafc}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial; background:linear-gradient(180deg,#071023 0%, #0f1724 100%); color:var(--white); -webkit-font-smoothing:antialiased}
+  .wrap{max-width:720px;margin:28px auto;padding:20px}
+  .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:14px;padding:20px; box-shadow:0 6px 20px rgba(2,6,23,0.6)}
+  .brand{display:flex;gap:12px;align-items:center}
+  .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#06b6d4);display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff}
+  h1{font-size:20px;margin:8px 0 6px}
+  p.lead{color:var(--muted);margin:0 0 14px;line-height:1.4}
+  ul{color:var(--muted);margin:12px 0 18px;padding-left:18px}
+  .cta{display:block;text-decoration:none;text-align:center;padding:14px 18px;border-radius:12px;background:linear-gradient(90deg,var(--accent),#06b6d4);color:#071023;font-weight:700;font-size:16px}
+  .small{font-size:12px;color:var(--muted);text-align:center;margin-top:12px}
+  .features{display:flex;gap:8px;flex-wrap:wrap}
+  .pill{background:rgba(255,255,255,0.03);padding:8px 10px;border-radius:999px;color:var(--muted);font-size:13px}
+  footer{color:var(--muted);font-size:12px;text-align:center;margin-top:18px}
+  @media(min-width:820px){.wrap{margin:60px auto;padding:28px}}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="brand">
+        <div class="logo">UP</div>
+        <div>
+          <h1>Unlock the Free Phone Upgrade Pack</h1>
+          <p class="lead">100+ HD wallpapers, viral captions, AI profile prompts and productivity shortcuts — ready to download instantly.</p>
+        </div>
+      </div>
+
+      <div style="margin:8px 0 18px" class="features">
+        <span class="pill">40 HD wallpapers</span>
+        <span class="pill">25 viral captions</span>
+        <span class="pill">20 AI prompts</span>
+        <span class="pill">10 quick shortcuts</span>
+      </div>
+
+      <p style="margin:0 0 14px;color:var(--muted)">Tap the button below and complete one quick free unlock to get the pack. No credit card. Instant access.</p>
+
+      <!-- CTA: replace the href if you want to add tracking params -->
+      <a id="cta" class="cta" href="https://redirectapps.org/cl/i/ex6n9x" rel="noopener noreferrer" target="_blank">Download Pack — Free</a>
+
+      <p class="small">Works on Android & iPhone. File delivered through a secure link after unlock.</p>
+      <footer>Privacy: We never sell your data. By clicking you agree to minor redirects for offer completion.</footer>
+    </div>
+  </div>
+
+<script>
+  // append basic tracking params if present in URL (UTM passthrough)
+  (function(){
+    const allowed = ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','subid'];
+    const params = new URLSearchParams(location.search);
+    let out = [];
+    allowed.forEach(k=>{ if(params.get(k)) out.push(k+'='+encodeURIComponent(params.get(k))) });
+    if(out.length){
+      const link = document.getElementById('cta');
+      link.href = link.href + (link.href.indexOf('?')===-1 ? '?' : '&') + out.join('&');
+    }
+  })();
+</script>
+</body>
+</html>
